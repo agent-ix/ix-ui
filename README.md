@@ -2,29 +2,19 @@
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/k8DVhuYBR2)
 
-> Design system for Agent IX — terminal-first UI components plus the shared, render-agnostic semantic vocabulary behind them.
+[**@agent-ix/ix-ui-semantic**](./packages/semantic) provides shared TypeScript
+phase states, glyphs and spinner frames. Renderers map these values to their
+own output. The package has zero runtime dependencies.
 
-`ix-ui` is a pnpm-workspace monorepo that ships the **terminal** side of the Agent IX
-design system. It is split so that the *meaning* of UI state lives in one
-dependency-free package and the *terminal rendering* of that state lives in another:
-
-| Package | What it is |
-|---------|------------|
-| [`@agent-ix/ix-ui-semantic`](./packages/semantic) | Platform-agnostic state types, glyph vocabulary, and spinner definitions. Zero runtime dependencies. The shared model that terminal **and** web renderers map to concrete symbols/colors. |
-| [`@agent-ix/ix-ui-cli`](./packages/cli) | Terminal UI components (built on Ink/React) for the Agent IX CLI ecosystem — frames, listings, phase tables, prompts, and status hooks. Consumes `ix-ui-semantic`. |
-
-For the web/React design system (oklch tokens, shadcn, Storybook), see
-[`ix-themes`](https://github.com/agent-ix/ix-themes) — `ix-ui` is terminal-only.
-
-## Install
-
-Both packages are published on the public npm registry under the `@agent-ix` scope:
-
-```bash
-npm install @agent-ix/ix-ui-cli @agent-ix/ix-ui-semantic
+```text
+npm install @agent-ix/ix-ui-semantic
 ```
 
-See each package's README for usage and the full export list.
+For native terminal commands, use the Rust [ix-ui crate](https://github.com/agent-ix/ix-cli/tree/main/crates/ix-ui)
+in the ix host and [ix-cli-kit](https://github.com/agent-ix/ix-cli-kit) for common
+CLI behavior. The [retirement record](retirement.md) describes the migration
+from the published Ink renderer. The shared package remains available to web
+and terminal clients.
 
 ## Development
 
@@ -39,7 +29,7 @@ make format         # prettier format
 ```
 
 ```
-packages/    # publishable libraries (semantic, cli)
+packages/    # publishable libraries (semantic)
 scripts/     # build tooling
 ```
 

@@ -7,5 +7,4 @@ description: "Index of artifacts in this directory."
 
 ## Contents
 
-* [Cli](./cli/index.md) - Cli artifacts.
 * [Semantic](./semantic/index.md) - Semantic artifacts.

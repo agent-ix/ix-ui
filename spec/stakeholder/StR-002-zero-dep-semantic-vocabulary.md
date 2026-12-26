@@ -22,8 +22,7 @@ A monorepo design system that couples types to a renderer forces every consumer 
 ## Context
 
 - `@agent-ix/ix-ui-semantic` has zero runtime dependencies by design.
-- `@agent-ix/ix-ui-cli` depends on `semantic` and adds terminal-specific rendering deps.
-- `ix-themes` (web/React) may reference the same semantic vocabulary independently without importing `ix-ui-cli`.
+- `ix-themes` (web/React) may reference the same semantic vocabulary independently.
 
 ## Validation Criteria
 
