@@ -2,7 +2,7 @@
 
 AGE-2382 slice G applies [FR-206](https://github.com/agent-ix/ix-cli/blob/main/spec/functional/host/FR-206-retire-typescript-packages.md)
 only to `@agent-ix/ix-ui-cli`. Keep this draft on hold until the Rust default
-switch, rollback window closure and recorded owner clearance. First attach
+switch and recorded owner clearance. First attach
 migration tests or an explicit drop decision for the former ix host, local
 and elements packages, ix-cli-core and each maintained direct or transitive
 consumer. Slice E must have completed. Record each tested revision and
