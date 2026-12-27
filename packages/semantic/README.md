@@ -9,9 +9,7 @@ Agent IX design system. It defines the semantic state types (phase states),
 the glyph map those states resolve to, and the spinner/animation definitions —
 but it does **not** render anything itself.
 
-Both the terminal renderer
-([`@agent-ix/ix-ui-cli`](https://github.com/agent-ix/ix-ui)) and web renderers
-consume this package so they share one semantic model: a `running` phase means
+Terminal and web renderers consume this package so they share one semantic model: a `running` phase means
 the same thing everywhere, and each renderer maps the abstract glyph to a
 concrete symbol/color for its target. This is a dependency-free leaf package
 with **zero runtime dependencies**.
